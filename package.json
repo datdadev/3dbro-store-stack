@@ -1,0 +1,13 @@
+{
+  "name": "thiendanglamgi-rebuild",
+  "version": "1.0.0",
+  "description": "Full stack rebuild inspired by thiendanglamgi.com",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
